@@ -141,7 +141,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 7.39%
+        Python 7.40%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
@@ -180,8 +180,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="85.92"
-          d="M 72.82323952605483 80.7659005512065 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
+          size="85.91"
+          d="M 72.80069106526706 80.79345527364353 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
           stroke="#DA5B0B"
           fill="none"
           stroke-width="12">
@@ -191,8 +191,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="7.39"
-          d="M 93.54238645920833 64.93293708916508 A 56.66666666666667 56.66666666666667 0 0 0 72.82323952605483 80.7659005512065"
+          size="7.4"
+          d="M 93.54238645920833 64.93293708916508 A 56.66666666666667 56.66666666666667 0 0 0 72.80069106526706 80.79345527364353"
           stroke="#3572A5"
           fill="none"
           stroke-width="12">
